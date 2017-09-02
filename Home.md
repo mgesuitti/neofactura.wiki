@@ -1,0 +1,18 @@
+# ¡Bienvenidos a la wiki de neofactura!
+
+## ¿Por dónde comenzamos?
+
+Deberías generar un certificado de homologación para probar tu sistema (Luego pasarías a generar el de producción cuando estés seguro del correcto funcionamiento)
+
+## ¿Cómo genero un certificado para el webservice de autenticación de AFIP llamado WSAA?
+
+1. Si utilizas Windows bajar http://www.slproweb.com/products/Win32OpenSSL.html y si utilizas Linux puedes instalar openssl desde consola.
+2. Generar clave privada en consola, utilizaremos como nombre de archivo "privada":
+
+`openssl genrsa -out privada 2048`
+
+3. Generar archivo CSR en consola (Es necesario para subir en el sistema de afip y que nos den el certificado correspondiente):
+`openssl req -new -key privada -subj "/C=AR/O=TUEMPRESA/CN=TUSISTEMA/serialNumber=CUIT XX-XXXXXXXX-X” -out ARCHIVOCSR`
+4. Subir el archivo “ ARCHIVOCSR” en afip, y con eso te dejan descargar un archivo (certificado): ponerle el nombre “certificado.pem”
+5. Los 2 archivos “privada” y “certificado.pem” deben copiarse en la carpeta ./key/homologacion/ de Neofactura o ./key/produccion/ según corresponda.
+ 
