@@ -49,3 +49,7 @@ Es importante que tus primeras factura las realices conectándote en modo de hom
             //No pudo crearse el cliente de conexión con AFIP  y $result["msg"] contendrá el motivo
 
         }
+
+## Estructura del comprobante esperada por Neofactura
+
+La estructura esperada es un arreglo que contiene todos los campos con los mismos nombres indicados en el manual de afip -> [Manual WSFEV1](http://www.afip.gov.ar/fe/documentos/manual_desarrollador_COMPG_v2.pdf)
