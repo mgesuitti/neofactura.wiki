@@ -19,4 +19,33 @@ Es importante entender que haremos uso de dos webservice de AFIP, uno se llama W
 
 4. Subir el archivo “ ARCHIVOCSR” en afip, y con eso te dejan descargar un archivo (certificado): ponerle el nombre “certificado.pem”
 5. Los 2 archivos “privada” y “certificado.pem” deben copiarse en la carpeta ./key/homologacion/ de Neofactura o ./key/produccion/ según corresponda.
- 
+
+## ¿Cómo emito una factura electrónica?
+
+Es importante que tus primeras factura las realices conectándote en modo de homologación.
+
+        $afip = new Wsfev1($cuit, Wsaa::MODO_HOMOLOGACION); 
+
+        $result = $afip->init(); //Crea el cliente SOAP
+
+        if ($result["code"] === Wsfev1::RESULT_OK) {
+
+            $result = $afip->emitirComprobante($voucher); //$voucher debe tener la estructura esperada (ver a continuación de la wiki)
+
+            if ($result["code"] === Wsfev1::RESULT_OK) {
+
+                //La facturacion electronica finalizo correctamente
+
+                //$result["cae"] y $result["fechaVencimientoCAE"] son datos que deberías almacenar
+
+            } else {
+
+                //No pudo emitirse la factura y $result["msg"] contendrá el motivo
+
+            }
+
+        } else {
+
+            //No pudo crearse el cliente de conexión con AFIP  y $result["msg"] contendrá el motivo
+
+        }
