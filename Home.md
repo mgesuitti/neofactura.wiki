@@ -1,4 +1,4 @@
-# ¡Bienvenidos a la wiki de neofactura!
+# ¡Bienvenidos a la wiki de Neofactura!
 
 ## ¿Por dónde comenzamos?
 
