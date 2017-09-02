@@ -4,6 +4,8 @@
 
 Deberías generar un certificado de homologación para probar tu sistema (Luego pasarías a generar el de producción cuando estés seguro del correcto funcionamiento)
 
+Es importante entender que haremos uso de dos webservice de AFIP, uno se llama WSAA que sirve para autenticarse y otro que se llama WSFEV1 que sirve para emitir la factura electrónica.
+
 ## ¿Cómo genero un certificado para el webservice de autenticación de AFIP llamado WSAA?
 
 1. Si utilizas Windows bajar http://www.slproweb.com/products/Win32OpenSSL.html y si utilizas Linux puedes instalar openssl desde consola.
