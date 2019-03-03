@@ -54,4 +54,4 @@ Es importante que tus primeras factura las realices conectándote en modo de hom
 
 La estructura esperada es un arreglo con los datos necesarios para el comprobante, los nombres no concuerdan con el [Manual WSFEV1](http://www.afip.gov.ar/fe/documentos/manual_desarrollador_COMPG_v2.pdf) ya que se especificó una estructura que permita enviar la misma estructura a distintos webservice sin tener que adaptarla a cada uno.
 
-[Próximamente un ejemplo de la misma, por el momento se puede ver en el archivo wsfev1.php en el método _comprobante()]
+El ejemplo se puede ver en los archivos test[Comprobate].php (Comprobante = FacturaA, FacturaB, etc)
